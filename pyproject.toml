@@ -14,4 +14,8 @@ dependencies = [
     "langchain-tavily>=0.2.18",
     "python-dotenv>=1.2.2",
     "tavily-python>=0.7.24",
+
+    "langchain-classic>=1.0.0",
+    "langchain-community>=0.3.27",
+    "langchain-pinecone>=0.2.11",
 ]
